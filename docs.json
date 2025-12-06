@@ -1,0 +1,55 @@
+[
+  {
+    "Command": [],
+    "Constant": [],
+    "Constructor": [],
+    "Deprecated": [],
+    "Field": [],
+    "Function": [],
+    "Method": [
+      {
+        "def": "ReloadConfigurationOrRelaunch:start()",
+        "desc": "Start ReloadConfigurationOrRelaunch",
+        "doc": "Start ReloadConfigurationOrRelaunch\n\nParameters:\n * None",
+        "examples": [],
+        "file": "./init.lua",
+        "lineno": "35",
+        "name": "start",
+        "notes": [],
+        "parameters": [
+          " * None"
+        ],
+        "returns": [],
+        "signature": "ReloadConfigurationOrRelaunch:start()",
+        "stripped_doc": "",
+        "type": "Method"
+      }
+    ],
+    "Variable": [],
+    "desc": "Like ReloadConfiguration but if `.so` files change, cause a relauch of hammerspoon (without the hotkeys and extra paths stuff).",
+    "doc": "Like ReloadConfiguration but if `.so` files change, cause a relauch of hammerspoon (without the hotkeys and extra paths stuff).\nAlso does a bit of debouncing.",
+    "items": [
+      {
+        "def": "ReloadConfigurationOrRelaunch:start()",
+        "desc": "Start ReloadConfigurationOrRelaunch",
+        "doc": "Start ReloadConfigurationOrRelaunch\n\nParameters:\n * None",
+        "examples": [],
+        "file": "./init.lua",
+        "lineno": "35",
+        "name": "start",
+        "notes": [],
+        "parameters": [
+          " * None"
+        ],
+        "returns": [],
+        "signature": "ReloadConfigurationOrRelaunch:start()",
+        "stripped_doc": "",
+        "type": "Method"
+      }
+    ],
+    "name": "ReloadConfigurationOrRelaunch",
+    "stripped_doc": "Also does a bit of debouncing.",
+    "submodules": [],
+    "type": "Module"
+  }
+]
